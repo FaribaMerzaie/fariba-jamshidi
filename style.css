@@ -1,0 +1,526 @@
+* {
+  box-sizing: border-box;
+}
+body {
+  background-color: #ffffff;
+  font-family: "Trebuchet MS", Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  color: #0e0d0d;
+  line-height: 1.6;
+}
+header {
+  background: linear-gradient(135deg, #3f6963, #84dbcd);
+  text-align: center;
+  padding: 25px 15px;
+  box-shadow: 0 6px 20px rgb(255, 253, 139);
+  border: 3px solid #1cc9c0;
+  border-radius: 18px;
+}
+
+header h1 {
+  font-family: Georgia, serif;
+  font-size: 46px;
+  margin: 0;
+  letter-spacing: 2px;
+  font-weight: bold;
+  text-shadow: 3px 4px 6px rgba(0, 0, 0, 0.18);
+}
+header p {
+  font-size: 20px;
+  margin-top: 15px;
+  letter-spacing: 1px;
+  opacity: 0.95;
+}
+nav {
+  background: linear-gradient(90deg, #316b68, #ffffff);
+  text-align: center;
+  padding: 20px;
+  box-shadow: 0 4px 12px rgba(232, 93, 142, 0.2);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  border: 2px solid #b9eee5;
+  border-radius: 18px;
+}
+nav a {
+  display: inline-block;
+  font-weight: bold;
+  color: #704a40;
+  text-decoration: none;
+  font-size: 17px;
+  margin: 0 10px;
+  padding: 10px 20px;
+  border-radius: 25px;
+  transition:
+    color 0.3s ease,
+    background-color 0.3s ease;
+}
+
+nav a:hover {
+  color: #ffffff;
+  background-color: #173a1b;
+  border-radius: 25px;
+}
+/*Theme Toggle Button*/
+#theme-toggle {
+  background: linear-gradient(135deg, #316b68, #70b9a5);
+  color: #ffffff;
+  border: 2px solid #b9eee5;
+  border-radius: 25px;
+  padding: 10px 20px;
+  margin-left: 12px;
+  font-size: 15px;
+  font-weight: bold;
+  cursor: pointer;
+  transition:
+    background-color 0.3s ease,
+    transform 0.3s ease,
+    box-shadow 0.3s ease;
+  box-shadow: 0 4px 10px rgba(49, 107, 104, 0.2);
+}
+#theme-toggle:hover {
+  background: linear-gradient(135deg, #e85d8e, #f28cb5);
+  transform: translateY(-3px);
+  box-shadow: 0 6px 15px rgba(232, 93, 142, 0.25);
+}
+#theme-toggle:focus-visible {
+  outline: 3px solid #e85d8e;
+  outline-offset: 4px;
+}
+/*Collection Heading*/
+.collection-heading {
+  background: linear-gradient(135deg, #47e7d2, #5eebc1);
+  text-align: center;
+  padding: 22px;
+  margin: 30px 15px 0;
+  border: 2px solid #ffffff;
+  border-radius: 18px;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.12);
+}
+.collection-heading h2 {
+  color: #267e70;
+  font-family: Georgia, serif;
+  font-size: 32px;
+  margin: 0;
+}
+/* Flower Section*/
+#flowers {
+  background: linear-gradient(135deg, #47e7d2, #5eebc1);
+  padding: 60px 20px;
+  margin: 30px 15px;
+  text-align: center;
+  border-radius: 20px;
+  box-shadow: 0 8px 20px rgba(49, 107, 104, 0.15);
+}
+/* Flower Container*/
+.flower-container {
+  display: grid;
+  grid-template-columns: 1fr;
+  justify-content: center;
+  gap: 25px;
+  max-width: 850px;
+  margin: 35px auto 0;
+}
+/*Flower Row*/
+.flower-row {
+  display: flex;
+  flex-direction: row-reverse;
+  align-items: flex-start;
+  gap: 18px;
+  width: 100%;
+  max-width: none;
+  margin: 0 auto;
+}
+/*Flower Cards*/
+.flower-card {
+  width: 350px;
+  flex-shrink: 0;
+  padding: 7px;
+  background: linear-gradient(145deg, #ffffff, #f5fffb);
+  border: 3px solid #d7eee5;
+  border-radius: 40px 40px 10px 10px;
+  box-shadow: 0 8px 22px rgba(38, 100, 83, 0.15);
+  overflow: hidden;
+  transition:
+    transform 0.4s ease,
+    box-shadow 0.4s ease;
+}
+/*Card Hover*/
+.flower-card:hover {
+  transform: translateY(-7px) scale(1.02);
+  box-shadow: 0 14px 30px rgba(38, 100, 83, 0.22);
+}
+/*Flower Images*/
+.flower-card img {
+  width: 100%;
+  height: 260px;
+  object-fit: cover;
+  object-position: center;
+  border-radius: 40px 40px 10px 10px;
+  display: block;
+  transition: transform 0.4s ease;
+}
+.flower-card:hover img {
+  transform: scale(1.02);
+}
+/*Flower Information*/
+.flower-info {
+  flex: 1;
+  text-align: left;
+  background: none;
+  box-shadow: none;
+  padding: 0;
+}
+.flower-info p {
+  color: #4b665c;
+  font-size: 15px;
+  font-weight: bold;
+  line-height: 1.8;
+  margin: 0 0 18px;
+  text-align: left;
+}
+/*View Flower Button*/
+.flower-button {
+  display: inline-block;
+  background: linear-gradient(135deg, #3f6963, #70b9a5);
+  color: white;
+  text-decoration: none;
+  padding: 11px 24px;
+  border-radius: 25px;
+  font-weight: bold;
+  transition:
+    background-color 0.3s ease,
+    transform 0.3s ease;
+}
+.flower-button:hover {
+  background: #2d5149;
+  transform: translateY(-3px);
+}
+#about {
+  background: linear-gradient(135deg, #47e7d2, #5eebc1);
+  padding: 50px 25px;
+  margin: 30px 15px;
+  text-align: center;
+  border-radius: 20px;
+  box-shadow: 0 8px 20px rgba(49, 107, 104, 0.15);
+}
+#about h2 {
+  font-family: Georgia, serif;
+  font-size: 34px;
+  color: #267e70;
+  margin-bottom: 20px;
+  letter-spacing: 1px;
+  text-shadow: 2px 2px 4px rgba(13, 29, 28, 0.103);
+}
+#about p {
+  font-size: 18px;
+  color: #0f2928;
+  line-height: 1.8;
+  max-width: 700px;
+  margin: 0 auto;
+  font-weight: 500;
+}
+#contact {
+  background: linear-gradient(135deg, #5be7bf, #46f5c0);
+  padding: 50px 25px;
+  margin: 30px 15px;
+  text-align: center;
+  border-radius: 20px;
+  box-shadow: 0 8px 20px rgba(49, 107, 104, 0.15);
+}
+#contact h2 {
+  font-family: Georgia, serif;
+  font-size: 34px;
+  color: #267e70;
+  margin-bottom: 25px;
+  letter-spacing: 1px;
+  text-shadow: 2px 2px 4px rgba(49, 107, 104, 0.2);
+}
+#contact p {
+  font-size: 17px;
+  color: #174f49;
+  font-weight: 600;
+  line-height: 1.8;
+  margin: 12px 0;
+}
+#contact form {
+  max-width: 500px;
+  margin: 25px auto 0;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+#contact input,
+#contact textarea {
+  padding: 12px;
+  border: 2px solid #b9eee5;
+  border-radius: 10px;
+  font-size: 16px;
+  font-family: inherit;
+  transition:
+    border-color 0.3s ease,
+    box-shadow 0.3s ease;
+}
+#contact button {
+  background: linear-gradient(135deg, #316b68, #267e70);
+  color: #ffffff;
+  padding: 14px 25px;
+  border: none;
+  border-radius: 30px;
+  font-size: 17px;
+  font-weight: bold;
+  cursor: pointer;
+  transition:
+    transform 0.3s ease,
+    box-shadow 0.3s ease;
+  box-shadow: 0 5px 15px rgba(49, 107, 104, 0.25);
+}
+#contact button:hover {
+  background: linear-gradient(135deg, #e85d8e, #f28cb5);
+  transform: translateY(-4px);
+  box-shadow: 0 8px 20px rgba(232, 93, 142, 0.3);
+}
+#contact input:focus,
+#contact textarea:focus {
+  outline: none;
+  border-color: #267e70;
+  box-shadow: 0 0 10px rgba(38, 126, 112, 0.3);
+}
+footer {
+  background: linear-gradient(135deg, #316b68, #267e70);
+  color: #ffffff;
+  text-align: center;
+  padding: 25px 15px;
+  margin-top: 30px;
+  border-radius: 18px;
+  box-shadow: 0 5px 15px rgba(49, 107, 104, 0.2);
+}
+footer p {
+  font-size: 16px;
+  margin: 0;
+  letter-spacing: 1px;
+}
+@media screen and (max-width: 768px) {
+  header h1 {
+    font-size: 32px;
+  }
+  header p {
+    font-size: 16px;
+  }
+  nav {
+    padding: 10px;
+  }
+  nav a {
+    font-size: 14px;
+    margin: 5px;
+    padding: 8px 12px;
+  }
+  .flower-container {
+    grid-template-columns: 1fr;
+  }
+  .flower-card {
+    width: 100%;
+    max-width: 350px;
+  }
+  #flowers,
+  #about,
+  #contact {
+    padding: 30px 15px;
+  }
+  .flower-row {
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+    min-width: 0;
+  }
+  .flower-info {
+    width: 100%;
+    text-align: center;
+  }
+  .flower-info p {
+    text-align: center;
+  }
+}
+@media screen and (max-width: 480px) {
+  header h1 {
+    font-size: 26px;
+  }
+  header p {
+    font-size: 14px;
+  }
+  nav a {
+    display: block;
+    margin: 8px auto;
+    width: 80%;
+  }
+  .flower-card {
+    width: 100%;
+  }
+  .collection-heading h2,
+  #about h2,
+  #contact h2 {
+    font-size: 26px;
+  }
+}
+@media screen and (min-width: 769px) and (max-width: 1024px) {
+  header h1 {
+    font-size: 38px;
+  }
+  nav a {
+    font-size: 15px;
+    padding: 9px 15px;
+    margin: 5px;
+  }
+  .flower-container {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+  #flowers,
+  #about,
+  #contact {
+    padding: 40px 20px;
+  }
+}
+/*Mobile Menu*/
+#menu-toggle {
+  display: none;
+}
+@media (max-width: 768px) {
+  #menu-toggle {
+    background: #316b68;
+    color: #ffffff;
+    display: block;
+    margin: 0 auto;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 20px;
+    cursor: pointer;
+  }
+  .nav-links {
+    display: none;
+  }
+  .nav-links.active {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+  }
+}
+.modal {
+  display: none;
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.9);
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+}
+.modal.active {
+  display: flex;
+}
+#close-modal {
+  background: transparent;
+  border: none;
+  position: absolute;
+  top: 20px;
+  right: 30px;
+  color: white;
+  font-size: 40px;
+  cursor: pointer;
+}
+#modal-image {
+  max-width: 90%;
+  max-height: 85%;
+  border-radius: 20px;
+}
+body.dark-mode {
+  background: #1e1e1e;
+  color: #ffffff;
+}
+body.dark-mode header,
+body.dark-mode nav,
+body.dark-mode footer {
+  background: #252525;
+}
+body.dark-mode #flowers,
+body.dark-mode #about,
+body.dark-mode #contact {
+  background: #2d2d2d;
+}
+body.dark-mode #flowers h2,
+body.dark-mode #about h2,
+body.dark-mode #contact h2 {
+  color: #ffffff;
+}
+body.dark-mode .flower-card {
+  background: #3a3a3a;
+  border-color: #666666;
+}
+body.dark-mode .flower-button {
+  background: linear-gradient(135deg, #416f68, #568f80);
+  border: 1px solid #7aa99b;
+}
+body.dark-mode .flower-item {
+  background: #353535;
+  border-color: #555555;
+}
+body.dark-mode #contact button {
+  background: linear-gradient(135deg, #416f68, #568f80);
+  border: 1px solid #7aa99b;
+}
+body.dark-mode .collection-heading {
+  background: #2d2d2d;
+  border-color: #555555;
+}
+body.dark-mode .flower-info p,
+body.dark-mode #about p,
+body.dark-mode #contact p {
+  color: #ffffff;
+}
+body.dark-mode #contact input,
+body.dark-mode #contact textarea {
+  background: #3a3a3a;
+  color: #ffffff;
+  border-color: #666666;
+}
+body.dark-mode .flower-button:hover {
+  background: #2d5149;
+}
+body.dark-mode .collection-heading h2 {
+  color: #ffffff;
+}
+body.dark-mode #theme-toggle {
+  background: linear-gradient(135deg, #416f68, #568f80);
+  color: #ffffff;
+  border-color: #7aa99b;
+}
+body.dark-mode #theme-toggle:hover {
+  background: linear-gradient(135deg, #e85d8e, #f28cb5);
+}
+/*Header Text Colors and Shadows*/
+header h1,
+header p {
+  color: #fff5d6;
+  text-shadow: 0 2px 5px rgba(0, 0, 0, 0.18);
+}
+body.dark-mode nav a {
+  color: #ffffff;
+}
+.flower-item {
+  padding: 15px 8px 5px 15px;
+  background: linear-gradient(135deg, #e8f8f2, #d5f1e8);
+  border-radius: 22px;
+  border: 3px solid #41a8af;
+  box-shadow: 0 5px 18px rgba(49, 107, 104, 0.12);
+}
+/*Keyboard Focus*/
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+textarea:focus-visible {
+  outline: 3px solid #e85d8e;
+  outline-offset: 4px;
+}
